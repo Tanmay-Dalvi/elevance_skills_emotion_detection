@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+dlib-bin
+imutils
+numpy<2.0.0
+scipy
+playsound==1.2.2

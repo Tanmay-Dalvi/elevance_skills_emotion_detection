@@ -1,0 +1,9 @@
+streamlit
+ultralytics
+opencv-python
+numpy<2.0.0
+pillow
+torch
+torchvision
+pandas
+# tempfile is part of the Python standard library; no install needed

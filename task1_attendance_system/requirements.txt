@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+face_recognition
+deepface
+numpy<2.0.0
+pandas
+openpyxl
+cmake
+dlib; python_version < "3.12"
+dlib-bin; python_version >= "3.12"
+pickle5; python_version < "3.8"
